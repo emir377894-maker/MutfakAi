@@ -1,0 +1,710 @@
+{
+  "tarifler": [
+    {
+      "id": "t01",
+      "ad": "Domatesli peynir tabağı",
+      "kategori": "Salata",
+      "porsiyon": 1,
+      "aciklama": "Domates ve beyaz peynir ile hazırlanan salata.",
+      "hazirlanis": [
+        "Domatesi dilimleyin",
+        "Peyniri ufalayın",
+        "Maydanoz ve zeytinyağıyla servis edin"
+      ],
+      "metin": "Domatesli peynir tabağı. Domates ve beyaz peynir ile hazırlanan salata. Malzemeler: domates 150 g, beyaz peynir 60 g, zeytinyağı 10 g, maydanoz 5 g. Alerjen: süt",
+      "malzemeler": [
+        {
+          "ad": "domates",
+          "gram": 150
+        },
+        {
+          "ad": "beyaz peynir",
+          "gram": 60
+        },
+        {
+          "ad": "zeytinyağı",
+          "gram": 10
+        },
+        {
+          "ad": "maydanoz",
+          "gram": 5
+        }
+      ],
+      "alerjenler": [
+        "süt"
+      ],
+      "kaynak": "Takım 4 için ChatGPT ile oluşturulmuş sentetik reçete taslağı. Gastronomi kontrolü bekliyor."
+    },
+    {
+      "id": "t02",
+      "ad": "Menemen",
+      "kategori": "Kahvaltı",
+      "porsiyon": 1,
+      "aciklama": "Domates ve yumurta ile hazırlanan kahvaltı.",
+      "hazirlanis": [
+        "Biberi yağda soteleyin",
+        "Domatesi ekleyip yumuşatın",
+        "Yumurtayı ve tuzu ekleyip tamamen pişirin"
+      ],
+      "metin": "Menemen. Domates ve yumurta ile hazırlanan kahvaltı. Malzemeler: domates 200 g, yumurta 100 g, yeşil biber 50 g, zeytinyağı 15 g, tuz 2 g. Alerjen: yumurta",
+      "malzemeler": [
+        {
+          "ad": "domates",
+          "gram": 200
+        },
+        {
+          "ad": "yumurta",
+          "gram": 100
+        },
+        {
+          "ad": "yeşil biber",
+          "gram": 50
+        },
+        {
+          "ad": "zeytinyağı",
+          "gram": 15
+        },
+        {
+          "ad": "tuz",
+          "gram": 2
+        }
+      ],
+      "alerjenler": [
+        "yumurta"
+      ],
+      "kaynak": "Takım 4 için ChatGPT ile oluşturulmuş sentetik reçete taslağı. Gastronomi kontrolü bekliyor."
+    },
+    {
+      "id": "t03",
+      "ad": "Peynirli omlet",
+      "kategori": "Kahvaltı",
+      "porsiyon": 1,
+      "aciklama": "Yumurta ve beyaz peynir ile hazırlanan kahvaltı.",
+      "hazirlanis": [
+        "Yumurtaları çırpın",
+        "Yağlı tavaya dökün",
+        "Peynir ve maydanozu ekleyip tamamen pişirin"
+      ],
+      "metin": "Peynirli omlet. Yumurta ve beyaz peynir ile hazırlanan kahvaltı. Malzemeler: yumurta 100 g, beyaz peynir 40 g, zeytinyağı 5 g, maydanoz 3 g. Alerjen: süt, yumurta",
+      "malzemeler": [
+        {
+          "ad": "yumurta",
+          "gram": 100
+        },
+        {
+          "ad": "beyaz peynir",
+          "gram": 40
+        },
+        {
+          "ad": "zeytinyağı",
+          "gram": 5
+        },
+        {
+          "ad": "maydanoz",
+          "gram": 3
+        }
+      ],
+      "alerjenler": [
+        "süt",
+        "yumurta"
+      ],
+      "kaynak": "Takım 4 için ChatGPT ile oluşturulmuş sentetik reçete taslağı. Gastronomi kontrolü bekliyor."
+    },
+    {
+      "id": "t04",
+      "ad": "Çoban salata",
+      "kategori": "Salata",
+      "porsiyon": 1,
+      "aciklama": "Domates ve salatalık ile hazırlanan salata.",
+      "hazirlanis": [
+        "Sebzeleri küp doğrayın",
+        "Limon suyu, tuz ve yağla karıştırın"
+      ],
+      "metin": "Çoban salata. Domates ve salatalık ile hazırlanan salata. Malzemeler: domates 120 g, salatalık 80 g, yeşil biber 20 g, kuru soğan 15 g, limon suyu 10 g, zeytinyağı 10 g, tuz 1 g. Alerjen: Listelenen bileşenlerde tanımlı alerjen yok. Etiketi kontrol edin.",
+      "malzemeler": [
+        {
+          "ad": "domates",
+          "gram": 120
+        },
+        {
+          "ad": "salatalık",
+          "gram": 80
+        },
+        {
+          "ad": "yeşil biber",
+          "gram": 20
+        },
+        {
+          "ad": "kuru soğan",
+          "gram": 15
+        },
+        {
+          "ad": "limon suyu",
+          "gram": 10
+        },
+        {
+          "ad": "zeytinyağı",
+          "gram": 10
+        },
+        {
+          "ad": "tuz",
+          "gram": 1
+        }
+      ],
+      "alerjenler": [],
+      "kaynak": "Takım 4 için ChatGPT ile oluşturulmuş sentetik reçete taslağı. Gastronomi kontrolü bekliyor."
+    },
+    {
+      "id": "t05",
+      "ad": "Mercimek çorbası",
+      "kategori": "Çorba",
+      "porsiyon": 1,
+      "aciklama": "Kırmızı mercimek ve kuru soğan ile hazırlanan çorba.",
+      "hazirlanis": [
+        "Soğan ve havucu yağda çevirin",
+        "Yıkanmış mercimeği ve suyu ekleyip yumuşayana kadar pişirin",
+        "Tuz ve kimyon ekleyip blenderdan geçirin"
+      ],
+      "metin": "Mercimek çorbası. Kırmızı mercimek ve kuru soğan ile hazırlanan çorba. Malzemeler: kırmızı mercimek 50 g, kuru soğan 20 g, havuç 20 g, su 300 g, zeytinyağı 8 g, tuz 2 g, kimyon 1 g. Alerjen: Listelenen bileşenlerde tanımlı alerjen yok. Etiketi kontrol edin.",
+      "malzemeler": [
+        {
+          "ad": "kırmızı mercimek",
+          "gram": 50
+        },
+        {
+          "ad": "kuru soğan",
+          "gram": 20
+        },
+        {
+          "ad": "havuç",
+          "gram": 20
+        },
+        {
+          "ad": "su",
+          "gram": 300
+        },
+        {
+          "ad": "zeytinyağı",
+          "gram": 8
+        },
+        {
+          "ad": "tuz",
+          "gram": 2
+        },
+        {
+          "ad": "kimyon",
+          "gram": 1
+        }
+      ],
+      "alerjenler": [],
+      "kaynak": "Takım 4 için ChatGPT ile oluşturulmuş sentetik reçete taslağı. Gastronomi kontrolü bekliyor."
+    },
+    {
+      "id": "t06",
+      "ad": "Sütlü domates çorbası",
+      "kategori": "Çorba",
+      "porsiyon": 1,
+      "aciklama": "Domates ve buğday unu ile hazırlanan çorba.",
+      "hazirlanis": [
+        "Unu tereyağında kavurun",
+        "Rendelenmiş domates ve suyla pişirin",
+        "Ilıttığınız sütü ve tuzu ekleyip karıştırarak kaynatın"
+      ],
+      "metin": "Sütlü domates çorbası. Domates ve buğday unu ile hazırlanan çorba. Malzemeler: domates 180 g, buğday unu 10 g, tereyağı 8 g, süt 60 g, su 120 g, tuz 2 g. Alerjen: buğday (gluten), süt",
+      "malzemeler": [
+        {
+          "ad": "domates",
+          "gram": 180
+        },
+        {
+          "ad": "buğday unu",
+          "gram": 10
+        },
+        {
+          "ad": "tereyağı",
+          "gram": 8
+        },
+        {
+          "ad": "süt",
+          "gram": 60
+        },
+        {
+          "ad": "su",
+          "gram": 120
+        },
+        {
+          "ad": "tuz",
+          "gram": 2
+        }
+      ],
+      "alerjenler": [
+        "buğday (gluten)",
+        "süt"
+      ],
+      "kaynak": "Takım 4 için ChatGPT ile oluşturulmuş sentetik reçete taslağı. Gastronomi kontrolü bekliyor."
+    },
+    {
+      "id": "t07",
+      "ad": "Pirinç pilavı",
+      "kategori": "Pilav",
+      "porsiyon": 1,
+      "aciklama": "Pirinç ve su ile hazırlanan pilav.",
+      "hazirlanis": [
+        "Pirinci yıkayıp süzün",
+        "Tereyağında çevirin",
+        "Suyu ve tuzu ekleyip kısık ateşte pişirin ve dinlendirin"
+      ],
+      "metin": "Pirinç pilavı. Pirinç ve su ile hazırlanan pilav. Malzemeler: pirinç 70 g, su 120 g, tereyağı 10 g, tuz 1 g. Alerjen: süt",
+      "malzemeler": [
+        {
+          "ad": "pirinç",
+          "gram": 70
+        },
+        {
+          "ad": "su",
+          "gram": 120
+        },
+        {
+          "ad": "tereyağı",
+          "gram": 10
+        },
+        {
+          "ad": "tuz",
+          "gram": 1
+        }
+      ],
+      "alerjenler": [
+        "süt"
+      ],
+      "kaynak": "Takım 4 için ChatGPT ile oluşturulmuş sentetik reçete taslağı. Gastronomi kontrolü bekliyor."
+    },
+    {
+      "id": "t08",
+      "ad": "Cacık",
+      "kategori": "Meze",
+      "porsiyon": 1,
+      "aciklama": "Yoğurt ve salatalık ile hazırlanan meze.",
+      "hazirlanis": [
+        "Yoğurdu suyla açın",
+        "Doğranmış salatalık, ezilmiş sarımsak, nane ve tuzla karıştırın"
+      ],
+      "metin": "Cacık. Yoğurt ve salatalık ile hazırlanan meze. Malzemeler: yoğurt 150 g, salatalık 70 g, sarımsak 2 g, su 40 g, kuru nane 1 g, tuz 1 g. Alerjen: süt",
+      "malzemeler": [
+        {
+          "ad": "yoğurt",
+          "gram": 150
+        },
+        {
+          "ad": "salatalık",
+          "gram": 70
+        },
+        {
+          "ad": "sarımsak",
+          "gram": 2
+        },
+        {
+          "ad": "su",
+          "gram": 40
+        },
+        {
+          "ad": "kuru nane",
+          "gram": 1
+        },
+        {
+          "ad": "tuz",
+          "gram": 1
+        }
+      ],
+      "alerjenler": [
+        "süt"
+      ],
+      "kaynak": "Takım 4 için ChatGPT ile oluşturulmuş sentetik reçete taslağı. Gastronomi kontrolü bekliyor."
+    },
+    {
+      "id": "t09",
+      "ad": "Kabak mücveri",
+      "kategori": "Ana yemek",
+      "porsiyon": 1,
+      "aciklama": "Kabak ve yumurta ile hazırlanan ana yemek.",
+      "hazirlanis": [
+        "Kabağı rendeleyip suyunu sıkın",
+        "Yumurta, un, dereotu ve tuzla karıştırın",
+        "Yağlı tavada ince parçalar hâlinde iki yüzünü ve içini pişirin"
+      ],
+      "metin": "Kabak mücveri. Kabak ve yumurta ile hazırlanan ana yemek. Malzemeler: kabak 200 g, yumurta 50 g, buğday unu 30 g, dereotu 5 g, zeytinyağı 15 g, tuz 1 g. Alerjen: buğday (gluten), yumurta",
+      "malzemeler": [
+        {
+          "ad": "kabak",
+          "gram": 200
+        },
+        {
+          "ad": "yumurta",
+          "gram": 50
+        },
+        {
+          "ad": "buğday unu",
+          "gram": 30
+        },
+        {
+          "ad": "dereotu",
+          "gram": 5
+        },
+        {
+          "ad": "zeytinyağı",
+          "gram": 15
+        },
+        {
+          "ad": "tuz",
+          "gram": 1
+        }
+      ],
+      "alerjenler": [
+        "buğday (gluten)",
+        "yumurta"
+      ],
+      "kaynak": "Takım 4 için ChatGPT ile oluşturulmuş sentetik reçete taslağı. Gastronomi kontrolü bekliyor."
+    },
+    {
+      "id": "t10",
+      "ad": "Sütlaç",
+      "kategori": "Tatlı",
+      "porsiyon": 1,
+      "aciklama": "Pirinç ve süt ile hazırlanan tatlı.",
+      "hazirlanis": [
+        "Pirinci suyla yumuşatın",
+        "Sütü ekleyip kıvam alana kadar pişirin",
+        "Şekeri ekleyip karıştırın",
+        "Kâseye alıp tarçın serpin"
+      ],
+      "metin": "Sütlaç. Pirinç ve süt ile hazırlanan tatlı. Malzemeler: pirinç 20 g, süt 180 g, su 80 g, şeker 20 g, tarçın 1 g. Alerjen: süt",
+      "malzemeler": [
+        {
+          "ad": "pirinç",
+          "gram": 20
+        },
+        {
+          "ad": "süt",
+          "gram": 180
+        },
+        {
+          "ad": "su",
+          "gram": 80
+        },
+        {
+          "ad": "şeker",
+          "gram": 20
+        },
+        {
+          "ad": "tarçın",
+          "gram": 1
+        }
+      ],
+      "alerjenler": [
+        "süt"
+      ],
+      "kaynak": "Takım 4 için ChatGPT ile oluşturulmuş sentetik reçete taslağı. Gastronomi kontrolü bekliyor."
+    }
+  ],
+  "stok": [
+    {
+      "malzeme": "domates",
+      "miktar_kg": 5,
+      "kg_fiyat": 40,
+      "son_kullanma": null,
+      "alerjenler": []
+    },
+    {
+      "malzeme": "beyaz peynir",
+      "miktar_kg": 2,
+      "kg_fiyat": 250,
+      "son_kullanma": null,
+      "alerjenler": [
+        "süt"
+      ]
+    },
+    {
+      "malzeme": "yumurta",
+      "miktar_kg": 1,
+      "kg_fiyat": 120,
+      "son_kullanma": null,
+      "alerjenler": [
+        "yumurta"
+      ]
+    },
+    {
+      "malzeme": "yeşil biber",
+      "miktar_kg": 1,
+      "kg_fiyat": 60,
+      "son_kullanma": null,
+      "alerjenler": []
+    },
+    {
+      "malzeme": "zeytinyağı",
+      "miktar_kg": 1,
+      "kg_fiyat": 350,
+      "son_kullanma": null,
+      "alerjenler": []
+    },
+    {
+      "malzeme": "tuz",
+      "miktar_kg": 1,
+      "kg_fiyat": 15,
+      "son_kullanma": null,
+      "alerjenler": []
+    },
+    {
+      "malzeme": "maydanoz",
+      "miktar_kg": 1,
+      "kg_fiyat": 120,
+      "son_kullanma": null,
+      "alerjenler": []
+    },
+    {
+      "malzeme": "salatalık",
+      "miktar_kg": 1,
+      "kg_fiyat": 45,
+      "son_kullanma": null,
+      "alerjenler": []
+    },
+    {
+      "malzeme": "limon suyu",
+      "miktar_kg": 1,
+      "kg_fiyat": 90,
+      "son_kullanma": null,
+      "alerjenler": []
+    },
+    {
+      "malzeme": "kuru soğan",
+      "miktar_kg": 1,
+      "kg_fiyat": 25,
+      "son_kullanma": null,
+      "alerjenler": []
+    },
+    {
+      "malzeme": "kırmızı mercimek",
+      "miktar_kg": 1,
+      "kg_fiyat": 75,
+      "son_kullanma": null,
+      "alerjenler": []
+    },
+    {
+      "malzeme": "su",
+      "miktar_kg": 20,
+      "kg_fiyat": 1,
+      "son_kullanma": null,
+      "alerjenler": []
+    },
+    {
+      "malzeme": "pirinç",
+      "miktar_kg": 1,
+      "kg_fiyat": 90,
+      "son_kullanma": null,
+      "alerjenler": []
+    },
+    {
+      "malzeme": "süt",
+      "miktar_kg": 1,
+      "kg_fiyat": 40,
+      "son_kullanma": null,
+      "alerjenler": [
+        "süt"
+      ]
+    },
+    {
+      "malzeme": "şeker",
+      "miktar_kg": 1,
+      "kg_fiyat": 50,
+      "son_kullanma": null,
+      "alerjenler": []
+    },
+    {
+      "malzeme": "yoğurt",
+      "miktar_kg": 1,
+      "kg_fiyat": 70,
+      "son_kullanma": null,
+      "alerjenler": [
+        "süt"
+      ]
+    },
+    {
+      "malzeme": "sarımsak",
+      "miktar_kg": 1,
+      "kg_fiyat": 200,
+      "son_kullanma": null,
+      "alerjenler": []
+    },
+    {
+      "malzeme": "patates",
+      "miktar_kg": 1,
+      "kg_fiyat": 30,
+      "son_kullanma": null,
+      "alerjenler": []
+    },
+    {
+      "malzeme": "havuç",
+      "miktar_kg": 1,
+      "kg_fiyat": 35,
+      "son_kullanma": null,
+      "alerjenler": []
+    },
+    {
+      "malzeme": "kabak",
+      "miktar_kg": 1,
+      "kg_fiyat": 50,
+      "son_kullanma": null,
+      "alerjenler": []
+    },
+    {
+      "malzeme": "patlıcan",
+      "miktar_kg": 1,
+      "kg_fiyat": 55,
+      "son_kullanma": null,
+      "alerjenler": []
+    },
+    {
+      "malzeme": "bulgur",
+      "miktar_kg": 1,
+      "kg_fiyat": 45,
+      "son_kullanma": null,
+      "alerjenler": [
+        "buğday (gluten)"
+      ]
+    },
+    {
+      "malzeme": "buğday unu",
+      "miktar_kg": 1,
+      "kg_fiyat": 35,
+      "son_kullanma": null,
+      "alerjenler": [
+        "buğday (gluten)"
+      ]
+    },
+    {
+      "malzeme": "tereyağı",
+      "miktar_kg": 1,
+      "kg_fiyat": 450,
+      "son_kullanma": null,
+      "alerjenler": [
+        "süt"
+      ]
+    },
+    {
+      "malzeme": "kaşar peyniri",
+      "miktar_kg": 1,
+      "kg_fiyat": 300,
+      "son_kullanma": null,
+      "alerjenler": [
+        "süt"
+      ]
+    },
+    {
+      "malzeme": "kültür mantarı",
+      "miktar_kg": 0,
+      "kg_fiyat": 110,
+      "son_kullanma": null,
+      "alerjenler": []
+    },
+    {
+      "malzeme": "ıspanak",
+      "miktar_kg": 1,
+      "kg_fiyat": 70,
+      "son_kullanma": null,
+      "alerjenler": []
+    },
+    {
+      "malzeme": "haşlanmış nohut",
+      "miktar_kg": 1,
+      "kg_fiyat": 85,
+      "son_kullanma": null,
+      "alerjenler": []
+    },
+    {
+      "malzeme": "haşlanmış kuru fasulye",
+      "miktar_kg": 1,
+      "kg_fiyat": 90,
+      "son_kullanma": null,
+      "alerjenler": []
+    },
+    {
+      "malzeme": "tahin",
+      "miktar_kg": 1,
+      "kg_fiyat": 230,
+      "son_kullanma": null,
+      "alerjenler": [
+        "susam"
+      ]
+    },
+    {
+      "malzeme": "kimyon",
+      "miktar_kg": 1,
+      "kg_fiyat": 500,
+      "son_kullanma": null,
+      "alerjenler": []
+    },
+    {
+      "malzeme": "kuru nane",
+      "miktar_kg": 1,
+      "kg_fiyat": 300,
+      "son_kullanma": null,
+      "alerjenler": []
+    },
+    {
+      "malzeme": "karabiber",
+      "miktar_kg": 1,
+      "kg_fiyat": 700,
+      "son_kullanma": null,
+      "alerjenler": []
+    },
+    {
+      "malzeme": "domates salçası",
+      "miktar_kg": 1,
+      "kg_fiyat": 100,
+      "son_kullanma": null,
+      "alerjenler": []
+    },
+    {
+      "malzeme": "kırmızı kapya biber",
+      "miktar_kg": 1,
+      "kg_fiyat": 75,
+      "son_kullanma": null,
+      "alerjenler": []
+    },
+    {
+      "malzeme": "dereotu",
+      "miktar_kg": 1,
+      "kg_fiyat": 150,
+      "son_kullanma": null,
+      "alerjenler": []
+    },
+    {
+      "malzeme": "ceviz içi",
+      "miktar_kg": 0.01,
+      "kg_fiyat": 600,
+      "son_kullanma": null,
+      "alerjenler": [
+        "ceviz"
+      ]
+    },
+    {
+      "malzeme": "mısır nişastası",
+      "miktar_kg": 1,
+      "kg_fiyat": 80,
+      "son_kullanma": null,
+      "alerjenler": []
+    },
+    {
+      "malzeme": "kakao",
+      "miktar_kg": 1,
+      "kg_fiyat": 450,
+      "son_kullanma": null,
+      "alerjenler": []
+    },
+    {
+      "malzeme": "tarçın",
+      "miktar_kg": 1,
+      "kg_fiyat": 400,
+      "son_kullanma": null,
+      "alerjenler": []
+    }
+  ]
+}
