@@ -7,3 +7,9 @@
 - Agent Skill kural dosyası ve AI günlüğü.
 
 Canlı AI, model ölçümü ve cihaz testi tamamlanmadı.
+
+## 2026-12-18
+- Tarif önerilerinde stok miktarı ve kayıtlı son kullanma tarihi kontrolü eklendi.
+- 25 vaka için boş model karşılaştırma tablosu eklendi.
+- README mevcut özellikler ve açık sınırlılıklarla güncellendi.
+- Cihaz ve model testleri bekliyor.
