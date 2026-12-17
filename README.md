@@ -1,18 +1,36 @@
 # MutfakAI
 
-**MutfakAI**, mutfak ekipleri ve tek kullanıcılı sadeleştirilmiş MVP senaryoları için **tarif önerisi**, **stok takibi** ve **maliyet hesabı** görevlerini bir araya getiren yardımcı uygulamadır.
+Gastronomi öğrencileri ve küçük mutfaklar için tarif, stok ve maliyet yönetimi prototipi.
 
-## Temel Görevler
-- **Tarif Önerisi:** Mevcut stok durumuna ve alerjen/kısıt koşullarına göre uygun tariflerin listelenmesi ve kontrolü.
-- **Stok Takibi:** Malzeme miktarlarının takibi, eksik ürünlerin belirlenmesi ve porsiyon/stok eşleşmesinin doğrulanması.
-- **Maliyet Hesabı:** Tarif ve porsiyon bazlı malzeme maliyetlerinin hesaplanması ve bütçe kontrolü.
+[Web uygulamasını aç](https://emir377894-maker.github.io/MutfakAi/)
 
-## Depodaki Dosyalar
-- `veri-10.json` ve `veri-20.json`: Sentetik tarif, malzeme, alerjen ve maliyet veri setleri.
-- `Tarif-Kontrol.html`: Tarif ve kontrol akışını incelemek için arayüz dosyası.
-- `README.md`: Proje kapsamı, sadeleştirme kararları ve kullanım notları.
+## Özellikler
+- 30 hazır tarif: gramaj, porsiyon, alerjen, hazırlama, teknik noktalar ve maliyet.
+- 40 örnek stok malzemesi; ekleme, düzenleme, silme ve cihazda saklama.
+- Seçilen malzemelere, kayıtlı miktarlara ve son kullanma tarihlerine göre kural tabanlı öneri.
+- Chef Lab: kişisel reçete oluşturma ve Flavor DNA öz değerlendirmesi.
+- Chef Vault: kişisel reçeteleri saklama, TXT ve JSON dışa aktarma.
+- Chef Archive: 25 temel sos, fond, hamur ve mereng reçetesi.
+- Kronometre, koyu mod ve kısmi İngilizce arayüz.
 
-## Kapsam, Sadeleştirme ve Sınırlılıklar
-- Bu sürüm **tek kişilik sadeleştirilmiş MVP** kapsamında hazırlanmıştır; çoklu ekip modülleri, mobil APK paketleme, yerel gömülü model (EmbeddingGemma) veya model ince ayar (fine-tuning) kapsam dışıdır.
-- Veri setleri sentetik/örnek verilerden oluşur; gerçek mutfak operasyonuna geçmeden önce stok birimleri, alerjen etiketleri ve birim fiyatlar doğrulanmalıdır.
-- API anahtarları, gizli yapılandırmalar veya `.env` dosyaları depoya eklenmez.
+## Kullanıcı problemi
+Mutfakta mevcut malzemeleri değerlendirmek ve porsiyon maliyetini hesaplamak zaman alır. MutfakAI bu bilgileri tek bir arayüzde birleştirir. Kullanıcı eksik malzemeleri görebilir ve kendi reçetelerini düzenleyebilir. Örnek veriler eğitim amaçlıdır.
+
+## Üç kullanıcı görevi
+1. Domates ve peynir seçerek tarif önerisi al, eksikleri ve alerjenleri incele.
+2. Bir tarifin porsiyon maliyetini görüntüle.
+3. Stokta bir malzemenin miktarını güncelle ve öneriyi tekrar çalıştır.
+
+## Teknik yapı
+Statik HTML, CSS ve JavaScript; GitHub Pages. Kişisel reçeteler ve stok tarayıcının localStorage alanında tutulur. Sunucuya gönderilmez. Tarayıcı verilerinin temizlenmesi kayıtları silebilir.
+
+## AI ve değerlendirme
+- [Agent Skill taslağı](skills/mutfak-asistani/SKILL.md)
+- [EmbeddingGemma notebook taslağı](notebooks/embeddinggemma.ipynb)
+- [25 test vakası](docs/test-seti.csv)
+- [Karşılaştırma tablosu](docs/karsilastirma.csv)
+- [AI kullanım kaydı](docs/ai-log.md)
+- [Değişiklik geçmişi](CHANGELOG.md)
+
+## Sınırlılıklar
+Gemini/Claude canlı entegrasyonu ve gerçek model ölçümleri henüz tamamlanmadı. EmbeddingGemma notebook çalıştırılmadı; model sürümü ve çıktı şeması ders kılavuzuna göre doğrulanmalı. Android APK ve ayrı tanıtım sitesi henüz yok. Bu sürüm orijinal Expo/EAS mimarisinden farklı bir web prototipidir. Tarayıcı ve cihaz testleri ile kullanıcı testleri tamamlanmalıdır. Tarifler, stok ve fiyatlar örnek veridir; gerçek alerjen güvenliği ve gıda tazeliği ayrıca doğrulanmalıdır. API anahtarları depoya eklenmez.
