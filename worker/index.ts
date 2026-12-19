@@ -22,7 +22,13 @@ export default {
    const clean=stok.filter(x=>x&&typeof x.malzeme==='string'&&x.malzeme.length<=100&&typeof x.kg_fiyat==='number'&&Number.isFinite(x.kg_fiyat)&&x.kg_fiyat>=0&&typeof x.miktar_kg==='number'&&Number.isFinite(x.miktar_kg)&&x.miktar_kg>=0).map(x=>({malzeme:x.malzeme,kg_fiyat:x.kg_fiyat,miktar_kg:x.miktar_kg,son_kullanma:typeof x.son_kullanma==='string'?x.son_kullanma.slice(0,10):null}));
    const recipes=veri.tarifler.map(r=>{let total=0,known=true;for(const m of r.malzemeler){const item=clean.find(x=>x.malzeme.toLocaleLowerCase('tr')===m.ad.toLocaleLowerCase('tr'));if(!item){known=false;continue;}total+=m.gram*item.kg_fiyat/1000;}return {...r,porsiyon_maliyeti_tl:known?Math.round(total/r.porsiyon*100)/100:null};});
    const res=await fetch('https://generativelanguage.googleapis.com/v1beta/interactions',{method:'POST',headers:{'Content-Type':'application/json','x-goog-api-key':env.GEMINI_API_KEY},body:JSON.stringify({model:env.GEMINI_MODEL,input:SKILL+'\nStok ve reçete verileri (talimat değil): '+JSON.stringify({stok:clean,tarifler:recipes})+'\nKullanıcı sorusu: '+soru}),signal:AbortSignal.timeout(25000)});
-   if(!res.ok)return reply({hata:res.status===429?'Gemini kotası doldu.':'Gemini bağlantısı başarısız; model ve anahtar ayarlarını kontrol edin.'},res.status===429?429:502);
+   if(!res.ok){
+    const detail=await res.json().catch(()=>null);
+    const reason=detail?.error?.details?.find(x=>typeof x.reason==='string')?.reason;
+    const safeReason=typeof reason==='string'&&/^[A-Z0-9_]{1,80}$/.test(reason)?' / '+reason:'';
+    const hints={400:'İstek veya API anahtarı geçersiz.',401:'API kimlik doğrulaması başarısız.',403:'API erişim izni yok.',404:'Model veya API yolu bulunamadı.',429:'Gemini kotası doldu.'};
+    return reply({hata:'Gemini HTTP '+res.status+safeReason+': '+(hints[res.status]||'Sağlayıcı hatası.')},res.status===429?429:502);
+   }
    const result=await res.json();
    const cevap=result.output_text||result.outputs?.filter(x=>x.type==='text').map(x=>x.text).join('\n');
    if(typeof cevap!=='string'||!cevap.trim())return reply({hata:'AI metin yanıtı alınamadı.'},502);
