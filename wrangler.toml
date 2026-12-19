@@ -1,5 +1,6 @@
-name = "mutfakai-chef-ai"
+name = "mutfakai"
 main = "worker/index.ts"
+keep_vars = true
 compatibility_date = "2026-12-19"
 
 [[ratelimits]]
