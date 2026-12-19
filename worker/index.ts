@@ -10,8 +10,9 @@ export default {
   if(request.method!=='POST') return reply({hata:'POST gerekli.'},405);
   if(!env.GEMINI_API_KEY||!env.GEMINI_MODEL) return reply({hata:'AI sunucusu yapılandırılmadı.'},503);
   // CORS is not authentication. Do not expose a paid API key through this demo.
-  if(!env.AI_LIMITER) return reply({hata:'İstek sınırı yapılandırılmadı.'},503);
-  const limit=await env.AI_LIMITER.limit({key:'mutfakai-demo'});
+  const limiter=env.AI_LIMIT||env.AI_LIMITER;
+  if(!limiter) return reply({hata:'İstek sınırı yapılandırılmadı.'},503);
+  const limit=await limiter.limit({key:'mutfakai-demo'});
   if(!limit.success) return reply({hata:'İstek sınırı doldu. Biraz sonra tekrar dene.'},429);
   try {
    const raw=await request.text();
