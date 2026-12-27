@@ -1,4 +1,4 @@
-<!doctype html><html lang="tr"><head><script>try{document.documentElement.dataset.theme=localStorage.getItem('mutfak-theme')||'light'}catch(e){}</script><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>MutfakAI</title><link rel="manifest" href="./manifest.webmanifest"><link rel="icon" href="./icon.svg"><meta name="theme-color" content="#26251e"><style>
+<!doctype html><html lang="tr"><head><script>try{document.documentElement.dataset.theme=localStorage.getItem('mutfak-theme')||'light'}catch(e){}</script><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>MutfakAI</title><link rel="manifest" href="./manifest.webmanifest"><link rel="icon" href="./icon.svg"><meta name="theme-color" content="#222a22"><style>
 :root {
   color-scheme: light;
   --bg: #f5f1e9;
@@ -205,15 +205,15 @@ html[data-theme=dark] {
 .drawer-grid section { display: grid; align-content: start; gap: 7px; }
 .drawer-grid h2 { font: 650 18px/1.15 Georgia,serif; margin: 4px 0; color: #ffd7c1; }
 #drawer button { width: 100%; border-color: var(--header-line); font-size: .92rem; }
-.cookbook-hero { display: grid; grid-template-columns: minmax(0,.85fr) minmax(0,1.15fr); border: 1px solid var(--line); background: var(--surface); border-radius: clamp(18px,3vw,34px); overflow: hidden; box-shadow: var(--shadow); }
-.hero-copy { align-self: center; padding: clamp(20px,5vw,64px); }
+
+
 #quotetext { margin: 0 0 13px; font: italic 600 clamp(17px,2.2vw,23px)/1.1 Georgia,serif; letter-spacing: 0; color: var(--accent); }
-.hero-copy h1 { font: 650 clamp(44px,6.9vw,87px)/.91 Georgia,serif; letter-spacing: -.058em; }
-.hero-copy p:not(#quotetext) { max-width: 27ch; margin-block: 15px 22px; color: var(--muted); }
-.hero-actions { display: flex; flex-wrap: wrap; gap: 8px; }
-.hero-actions button { border-radius: 100px; }
-.hero-illustration { min-height: 335px; position: relative; background: #e6b693; }
-.hero-illustration img { display: block; width: 100%; height: 100%; position: absolute; inset: 0; object-fit: cover; }
+
+
+
+
+
+
 .catalog,.workbench { margin-top: clamp(30px,5vw,58px); }
 .recipe-toolbar { border: 0; gap: 12px; padding-bottom: 0; }
 #recipes { scroll-margin-top: 91px; }
@@ -246,9 +246,9 @@ html[data-theme=dark] {
 @media(max-width:760px) {
   .site-header .site-bar { grid-template-columns: 1fr auto; min-height: 62px; }
   .desktop-nav { display: none; }
-  .cookbook-hero { grid-template-columns: 1fr; }
-  .hero-illustration { min-height: 0; aspect-ratio: 1.55; }
-  .hero-copy h1 { max-width: 13ch; }
+  
+  
+  
   .drawer-grid { grid-template-columns: repeat(2,minmax(0,1fr)); }
   #cards { grid-template-columns: repeat(auto-fit,minmax(min(100%,230px),1fr)); }
 }
@@ -258,6 +258,90 @@ html[data-theme=dark] {
 }
 @media(prefers-reduced-motion:reduce) {
   *,*::before,*::after { scroll-behavior: auto !important; transition: none !important; }
+}
+
+:root {
+  --bg: #f7f5ef;
+  --surface: #fffdf8;
+  --soft: #f0ede4;
+  --ink: #212820;
+  --muted: #575e54;
+  --line: #dedfd4;
+  --accent: #435749;
+  --on-accent: #fffcf5;
+  --header: #222a22;
+  --header-text: #f8f3e8;
+  --header-line: #70786e;
+  --shadow: 0 9px 23px #2730240a;
+  --art-paper: #f4efe4;
+}
+html[data-theme=dark] {
+  --bg: #191b19;
+  --surface: #232623;
+  --soft: #2c302c;
+  --ink: #f5f2e8;
+  --muted: #c0c7bb;
+  --line: #474e47;
+  --accent: #c7d9bb;
+  --on-accent: #1d2b20;
+  --header: #202420;
+  --header-text: #f8f3e8;
+  --header-line: #6d786d;
+}
+.site-brand span { color: #d3ddc9; }
+.desktop-nav button[aria-current=page] { color: #e1ebdc; background: #ffffff18; }
+.catalog-intro {
+  display: grid;
+  grid-template-columns: minmax(0,1fr) auto;
+  gap: 16px 32px;
+  align-items: end;
+  border: 1px solid var(--line);
+  border-radius: 23px;
+  background: var(--surface);
+  padding: clamp(21px,4.1vw,46px);
+  box-shadow: var(--shadow);
+}
+.intro-copy { min-width: 0; }
+.catalog-intro #quotetext { font-size: clamp(16px,1.9vw,21px); margin-bottom: 10px; }
+.intro-copy h1 {
+  font: 650 clamp(37px,5.8vw,77px)/1.02 Georgia,serif;
+  letter-spacing: -.06em;
+  text-wrap: balance;
+}
+.intro-copy > p:last-child { color: var(--muted); margin: 12px 0 0; }
+.intro-actions { display: flex; flex-wrap: wrap; justify-content: flex-end; gap: 8px; }
+.intro-actions button { border-radius: 100px; }
+.catalog { margin-top: clamp(27px,4vw,43px); }
+#cards { gap: 14px; }
+#cards .recipe-card { border-radius: 17px; }
+#cards .recipe-card > .food-art { aspect-ratio: 1.25; background: var(--art-paper); }
+.recipe-copy > button.primary-action { background: transparent; color: var(--accent); border-color: var(--line); }
+.recipe-copy > button.primary-action:hover { border-color: var(--accent); }
+.recipe-meta { gap: 4px 8px; }
+.recipe-meta .cost { font-size: .83rem; }
+.recipe-favorite { background: var(--surface); border-color: var(--line); }
+.catalog-search input { background: var(--surface); }
+@media (min-width: 768px) and (max-width: 1440px) {
+  .site-header .site-bar { min-height: 64px; }
+  .site-bar, main { width: min(100% - 64px, 1230px); }
+  main { padding-top: 28px; }
+  .catalog-intro { padding: 30px 34px; }
+  .intro-copy h1 { font-size: clamp(46px,5.7vw,72px); }
+  .recipe-toolbar h2 { font-size: clamp(29px,3.2vw,39px); }
+  .category-chips button, .recipe-actions button { min-height: 44px; }
+  #cards .recipe-copy { padding: 15px 16px; }
+  #prep-dialog { width: min(800px, calc(100% - 80px)); max-height: 84dvh; }
+}
+@media (min-width: 900px) and (max-width: 1440px) {
+  #cards { grid-template-columns: repeat(3,minmax(0,1fr)); }
+}
+@media (min-width: 768px) and (max-width: 899px) {
+  #cards { grid-template-columns: repeat(2,minmax(0,1fr)); }
+  .intro-actions { flex-direction: column; }
+}
+@media (max-width: 767px) {
+  .catalog-intro { grid-template-columns: 1fr; }
+  .intro-actions { justify-content: flex-start; }
 }
 </style></head><body><header class="site-header">
   <div class="site-bar">
@@ -315,18 +399,15 @@ html[data-theme=dark] {
   <div id="menu-plan-items"></div>
   <div id="menu-plan-summary"></div>
 </section><section id="ai" class="recommend" hidden><h2>✦ Chef AI</h2><p>Tarif, alerjen, stok ve maliyet hakkında sor. Yanıtları kontrol et; AI hata yapabilir.</p><form id="aiform"><label for="aiquestion">Sorun</label><textarea id="aiquestion" required maxlength="2000" rows="4" style="width:100%;box-sizing:border-box" placeholder="Elimde domates ve yumurta var, ne yapabilirim?"></textarea><p>Yerel yanıt bu cihazdaki tarif ve stok kayıtlarını kullanır. Gemini’ye sorduğunda soru ve stok bilgileri AI hizmetine gönderilir.</p><button type="submit">Yerel yanıt al</button> <button id="aisend" type="submit">Gemini’ye sor</button></form><p id="aistatus" role="status" aria-live="polite"></p><div id="aianswer" style="white-space:pre-wrap;overflow-wrap:anywhere" aria-live="polite"></div></section><section id="archive" class="recommend" hidden><h2>Chef Archive</h2><p>Klasik gastronomi reçeteleri ve teknikleri.</p><details class="archivefolder"><summary>📁 Fransız mutfağının 5 temel sosu</summary><p>Öğrenme amaçlı örnek reçeteler; oranlar ve klasik yorumlar değişebilir.</p><details class="saucefile"><summary>📄 Béchamel</summary><h4>Malzemeler</h4><p>500 ml süt, 40 g tereyağı, 40 g un, tuz, muskat.</p><h4>Hazırlanış</h4><p>Tereyağını eritip unu ekle. Renk almadan karıştırarak pişir. Sütü azar azar çırparak ekle. Hafif kaynamada kıvam alana kadar pişir.</p><h4>Hedef kıvam ve kritik nokta</h4><p>Kaşığın arkasını kaplayan pürüzsüz sos; unu yakma, sütü kademeli ekle.</p><h4>Kullanım alanları</h4><p>Graten, lazanya, Mornay</p><h4>Alerjenler</h4><p>Süt, gluten.</p></details><details class="saucefile"><summary>📄 Velouté</summary><h4>Malzemeler</h4><p>500 ml açık renk tavuk veya balık fondu, 40 g tereyağı, 40 g un.</p><h4>Hazırlanış</h4><p>Açık renk roux hazırla. Fondu azar azar ekleyip çırp. Hafif kaynamada kıvam alana kadar pişir ve süz.</p><h4>Hedef kıvam ve kritik nokta</h4><p>Açık renk, ipeksi kıvam; roux kahverengileşmemeli.</p><h4>Kullanım alanları</h4><p>Suprême, Aurore</p><h4>Alerjenler</h4><p>Süt, gluten; balık fondu kullanılırsa balık.</p></details><details class="saucefile"><summary>📄 Espagnole</summary><h4>Malzemeler</h4><p>500 ml kahverengi et fondu, 30 g tereyağı, 30 g un, 80 g mirepoix, 20 g domates salçası.</p><h4>Hazırlanış</h4><p>Sebzeleri sotele. Un ve yağ ile kahverengi roux hazırla. Fondu, sebzeleri ve salçayı ekle. Hafif kaynamada pişir, süz.</p><h4>Hedef kıvam ve kritik nokta</h4><p>Koyu, parlak; roux yanmamalı, fondu süz.</p><h4>Kullanım alanları</h4><p>Demi-glace, et sosları</p><h4>Alerjenler</h4><p>Süt, gluten; mirepoix içinde kereviz.</p></details><details class="saucefile"><summary>📄 Sauce Tomate</summary><h4>Malzemeler</h4><p>800 g domates, 80 g soğan, 50 g havuç, 30 g kereviz, 20 g zeytinyağı, sarımsak, tuz.</p><h4>Hazırlanış</h4><p>Sebzeleri yağda yumuşat. Domatesleri ekle ve hafif kaynamada yoğunlaştır. İsteğe göre süz. Bu, klasik sosun sadeleştirilmiş bir yorumudur.</p><h4>Hedef kıvam ve kritik nokta</h4><p>Yoğun, çiğ domates tadı olmayan sos; dibini tutturma.</p><h4>Kullanım alanları</h4><p>Makarna, sebze</p><h4>Alerjenler</h4><p>Kereviz.</p></details><details class="saucefile"><summary>📄 Hollandaise</summary><h4>Malzemeler</h4><p>3 yumurta sarısı, 150 g sade yağ, 15 ml limon suyu, tuz.</p><h4>Hazırlanış</h4><p>Yumurta sarılarını limonla benmari üzerinde çırp. Ilık sade yağı azar azar ekleyerek emülsiyon oluştur. Pastörize yumurta kullan; bekletmeden servis et.</p><h4>Hedef kıvam ve kritik nokta</h4><p>Parlak emülsiyon; aşırı ısı kesilmeye yol açar, pastörize sarı kullan.</p><h4>Kullanım alanları</h4><p>Yumurta, kuşkonmaz</p><h4>Alerjenler</h4><p>Yumurta, süt.</p></details></details><details class="archivefolder"><summary>📁 Türev soslar · 8 reçete</summary><details class="saucefile"><summary>📄 Mornay</summary><h4>Malzemeler</h4><ul><li>500 g beşamel</li><li>80 g Gruyère</li><li>30 g Parmesan</li></ul><h4>Hazırlanış</h4><ol><li>Beşameli ısıt</li><li>ocaktan alıp rendelenmiş peynirleri azar azar karıştır</li><li>gerekirse sütle aç.</li></ol><h4>Hedef kıvam ve kritik nokta</h4><p>Pürüzsüz, akışkan; kaynatma, peynir ayrışabilir.</p><h4>Kullanım alanları</h4><p>Graten, sebze, makarna</p><h4>Alerjenler</h4><p>Süt, gluten</p></details><details class="saucefile"><summary>📄 Soubise</summary><h4>Malzemeler</h4><ul><li>300 g soğan</li><li>25 g tereyağı</li><li>300 g beşamel</li></ul><h4>Hazırlanış</h4><ol><li>Soğanı ince doğra</li><li>yağda renk almadan tamamen yumuşat</li><li>beşamelle birleştir, püre yap ve süz.</li></ol><h4>Hedef kıvam ve kritik nokta</h4><p>Tatlımsı, ipeksi; soğanı kızartma.</p><h4>Kullanım alanları</h4><p>Et ve sebze</p><h4>Alerjenler</h4><p>Süt, gluten</p></details><details class="saucefile"><summary>📄 Béarnaise</summary><h4>Malzemeler</h4><ul><li>3 pastörize sarı</li><li>150 g sade yağ</li><li>40 ml sirke</li><li>30 g arpacık soğanı</li><li>5 g tarhun</li></ul><h4>Hazırlanış</h4><ol><li>Sirke, soğan ve tarhunun yarısını yaklaşık 15 ml kalana dek indir</li><li>süz</li><li>sarılarla benmaride çırp</li><li>ılık yağı ince akışla ekle, kalan tarhunla bitir.</li></ol><h4>Hedef kıvam ve kritik nokta</h4><p>Kremamsı emülsiyon; aşırı ısıtma, hemen servis et.</p><h4>Kullanım alanları</h4><p>Izgara et</p><h4>Alerjenler</h4><p>Yumurta, süt</p></details><details class="saucefile"><summary>📄 Choron</summary><h4>Malzemeler</h4><ul><li>200 g béarnaise</li><li>25 g yoğun domates püresi</li></ul><h4>Hazırlanış</h4><ol><li>Domates püresini ayrı pişirip yoğunlaştır ve ılıt</li><li>béarnaise içine azar azar kat.</li></ol><h4>Hedef kıvam ve kritik nokta</h4><p>Homojen, pembe; sulu püre emülsiyonu bozar.</p><h4>Kullanım alanları</h4><p>Izgara et ve balık</p><h4>Alerjenler</h4><p>Yumurta, süt</p></details><details class="saucefile"><summary>📄 Demi-glace</summary><h4>Malzemeler</h4><ul><li>500 ml espagnole</li><li>500 ml kahverengi fond</li></ul><h4>Hazırlanış</h4><ol><li>Birleştir</li><li>hafif kaynamada yarıya indir</li><li>yüzeydeki yağı al, ince süz.</li></ol><h4>Hedef kıvam ve kritik nokta</h4><p>Parlak ve kaşığı kaplayan; tuzu en son ayarla.</p><h4>Kullanım alanları</h4><p>Et sosları</p><h4>Alerjenler</h4><p>Süt, gluten, kereviz</p></details><details class="saucefile"><summary>📄 Chasseur</summary><h4>Malzemeler</h4><ul><li>300 ml demi-glace</li><li>150 g mantar</li><li>40 g arpacık soğanı</li><li>80 ml fond</li><li>20 g tereyağı</li><li>10 g maydanoz</li></ul><h4>Hazırlanış</h4><ol><li>Mantarı yüksekçe ateşte sotele</li><li>soğanı ekle</li><li>fondla tavayı çöz</li><li>demi-glace ekleyip indir, maydanozla bitir.</li></ol><h4>Hedef kıvam ve kritik nokta</h4><p>Parlak, mantar aromalı; mantarı kalabalık tavada sulandırma.</p><h4>Kullanım alanları</h4><p>Tavuk ve et</p><h4>Alerjenler</h4><p>Süt, gluten, kereviz; alkolsüz uyarlama</p></details><details class="saucefile"><summary>📄 Suprême</summary><h4>Malzemeler</h4><ul><li>500 g tavuk velouté</li><li>100 g krema</li><li>15 g tereyağı</li></ul><h4>Hazırlanış</h4><ol><li>Veloutéyi hafifçe indir</li><li>kremayı ekleyip kıvamlandır</li><li>ocaktan alıp tereyağıyla bitir.</li></ol><h4>Hedef kıvam ve kritik nokta</h4><p>İpeksi ve açık renk; sert kaynatma.</p><h4>Kullanım alanları</h4><p>Tavuk</p><h4>Alerjenler</h4><p>Süt, gluten</p></details><details class="saucefile"><summary>📄 Aurore</summary><h4>Malzemeler</h4><ul><li>400 g velouté</li><li>60 g domates püresi</li><li>30 g krema</li></ul><h4>Hazırlanış</h4><ol><li>Püreyi ayrı yoğunlaştır</li><li>veloutéye ekle</li><li>kremayla tamamla.</li></ol><h4>Hedef kıvam ve kritik nokta</h4><p>Pürüzsüz pembe sos; domatesin çiğ tadı kalmamalı.</p><h4>Kullanım alanları</h4><p>Yumurta, tavuk</p><h4>Alerjenler</h4><p>Süt, gluten</p></details></details><details class="archivefolder"><summary>📁 Temel fondlar · 4 reçete</summary><details class="saucefile"><summary>📄 Beyaz tavuk fondu</summary><h4>Malzemeler</h4><ul><li>1 kg tavuk kemiği</li><li>2 l su</li><li>150 g soğan</li><li>100 g havuç</li><li>80 g kereviz</li><li>defne</li></ul><h4>Hazırlanış</h4><ol><li>Kemikleri soğuk suyla tencereye al</li><li>hafif kaynamaya getirip köpüğü al</li><li>sebzeleri ekle, 2–3 saat hafifçe pişir</li><li>süz.</li></ol><h4>Hedef kıvam ve kritik nokta</h4><p>Açık renk, temiz aroma; fokurdatma, tuzlama.</p><h4>Kullanım alanları</h4><p>Velouté, çorba</p><h4>Alerjenler</h4><p>Kereviz</p></details><details class="saucefile"><summary>📄 Kahverengi et fondu</summary><h4>Malzemeler</h4><ul><li>1 kg dana kemiği</li><li>2 l su</li><li>250 g mirepoix</li><li>30 g salça</li></ul><h4>Hazırlanış</h4><ol><li>Kemikleri 200°C fırında kahverengileştir</li><li>sebze ve salçayı son aşamada ekle</li><li>tepsiyi suyla çöz</li><li>tencerede 4–6 saat hafif kaynat, süz.</li></ol><h4>Hedef kıvam ve kritik nokta</h4><p>Koyu kehribar; yanık tat olmamalı.</p><h4>Kullanım alanları</h4><p>Espagnole, demi-glace</p><h4>Alerjenler</h4><p>Kereviz</p></details><details class="saucefile"><summary>📄 Balık fondu</summary><h4>Malzemeler</h4><ul><li>500 g beyaz balık kılçığı</li><li>1 l su</li><li>100 g soğan</li><li>50 g kereviz</li><li>10 g tereyağı</li></ul><h4>Hazırlanış</h4><ol><li>Kılçıkları temizle</li><li>sebzeleri yağda renk almadan yumuşat</li><li>su ve kılçıkları ekle</li><li>20–30 dakika hafif kaynatıp süz.</li></ol><h4>Hedef kıvam ve kritik nokta</h4><p>Hafif ve temiz; uzun pişirme acılık yapabilir.</p><h4>Kullanım alanları</h4><p>Balık sosları</p><h4>Alerjenler</h4><p>Balık, süt, kereviz</p></details><details class="saucefile"><summary>📄 Sebze fondu</summary><h4>Malzemeler</h4><ul><li>200 g soğan</li><li>150 g havuç</li><li>100 g kereviz</li><li>100 g pırasa</li><li>1.5 l su</li><li>defne</li></ul><h4>Hazırlanış</h4><ol><li>Sebzeleri eşit doğra</li><li>suyla birleştir</li><li>40–60 dakika hafif kaynat</li><li>bastırmadan süz.</li></ol><h4>Hedef kıvam ve kritik nokta</h4><p>Temiz sebze aroması; fazla indirgeme acılık verebilir.</p><h4>Kullanım alanları</h4><p>Çorba, risotto</p><h4>Alerjenler</h4><p>Kereviz</p></details></details><details class="archivefolder"><summary>📁 Temel hamurlar · 5 reçete</summary><details class="saucefile"><summary>📄 Pâte brisée</summary><h4>Malzemeler</h4><ul><li>250 g un</li><li>125 g soğuk tereyağı</li><li>60 g soğuk su</li><li>4 g tuz</li></ul><h4>Hazırlanış</h4><ol><li>Un ve yağı kumlu dokuya getir</li><li>suyu ekleyip yalnızca birleşene kadar karıştır</li><li>30 dakika soğut</li><li>açıp kalıba yerleştir</li><li>180°C'de tarifine göre pişir.</li></ol><h4>Hedef kıvam ve kritik nokta</h4><p>Gevrek, çekmeyen hamur; fazla yoğurma.</p><h4>Kullanım alanları</h4><p>Quiche, tart</p><h4>Alerjenler</h4><p>Gluten, süt</p></details><details class="saucefile"><summary>📄 Pâte sablée</summary><h4>Malzemeler</h4><ul><li>250 g un</li><li>150 g tereyağı</li><li>90 g pudra şekeri</li><li>50 g yumurta</li></ul><h4>Hazırlanış</h4><ol><li>Yağ ve unu kumlaştır</li><li>şeker ve yumurtayı ekle</li><li>kısa karıştır</li><li>soğut, aç</li><li>170°C'de altın rengine kadar pişir.</li></ol><h4>Hedef kıvam ve kritik nokta</h4><p>Kumlu ve kırılgan; hamuru ısıtma.</p><h4>Kullanım alanları</h4><p>Tatlı tart</p><h4>Alerjenler</h4><p>Gluten, süt, yumurta</p></details><details class="saucefile"><summary>📄 Pâte sucrée</summary><h4>Malzemeler</h4><ul><li>250 g un</li><li>125 g tereyağı</li><li>100 g pudra şekeri</li><li>50 g yumurta</li></ul><h4>Hazırlanış</h4><ol><li>Yağ ve şekeri karıştır</li><li>yumurtayı ekle</li><li>unu kısa süre karıştır</li><li>soğut, aç, kalıpla</li><li>170°C'de pişir.</li></ol><h4>Hedef kıvam ve kritik nokta</h4><p>Düzgün, gevrek kabuk; fazla hava katma.</p><h4>Kullanım alanları</h4><p>Meyveli tart</p><h4>Alerjenler</h4><p>Gluten, süt, yumurta</p></details><details class="saucefile"><summary>📄 Pâte à choux</summary><h4>Malzemeler</h4><ul><li>125 g su</li><li>125 g süt</li><li>100 g tereyağı</li><li>150 g un</li><li>200 g yumurta (gerektiği kadar)</li><li>3 g tuz</li></ul><h4>Hazırlanış</h4><ol><li>Sıvı, yağ ve tuzu kaynat</li><li>unu tek seferde ekle</li><li>hamuru tencerede kurut</li><li>ılıtıp yumurtayı azar azar ekle</li><li>sık ve 190°C'de kabarıp kuruyana dek pişir.</li></ol><h4>Hedef kıvam ve kritik nokta</h4><p>Spatuladan V biçiminde düşen hamur; erken fırın açma.</p><h4>Kullanım alanları</h4><p>Éclair, profiterol</p><h4>Alerjenler</h4><p>Gluten, süt, yumurta</p></details><details class="saucefile"><summary>📄 Pâte feuilletée</summary><h4>Malzemeler</h4><ul><li>250 g un</li><li>125 g su</li><li>5 g tuz</li><li>200 g katlama tereyağı</li></ul><h4>Hazırlanış</h4><ol><li>Un, su ve tuzla hamur yap</li><li>soğut</li><li>benzer sertlikteki yağı hamura kapat</li><li>altı tek katlama yap, her iki katlamada soğut</li><li>aç ve 200°C civarında katlar kızarana dek pişir.</li></ol><h4>Hedef kıvam ve kritik nokta</h4><p>Belirgin gevrek katlar; yağ erimemeli.</p><h4>Kullanım alanları</h4><p>Milföy, mille-feuille</p><h4>Alerjenler</h4><p>Gluten, süt</p></details></details><details class="archivefolder"><summary>📁 Mereng çeşitleri · 3 reçete</summary><details class="saucefile"><summary>📄 Fransız merengi</summary><h4>Malzemeler</h4><ul><li>100 g pastörize yumurta akı</li><li>200 g ince şeker</li></ul><h4>Hazırlanış</h4><ol><li>Yağsız kapta akları köpürt</li><li>şekeri azar azar ekle</li><li>sert parlak tepe oluşana dek çırp</li><li>şekillendirip 90–100°C'de kurut.</li></ol><h4>Hedef kıvam ve kritik nokta</h4><p>Parlak, sert tepe; yağ ve sarı bulaşmamalı.</p><h4>Kullanım alanları</h4><p>Beze, pavlova</p><h4>Alerjenler</h4><p>Yumurta</p></details><details class="saucefile"><summary>📄 İsviçre merengi</summary><h4>Malzemeler</h4><ul><li>100 g pastörize yumurta akı</li><li>200 g şeker</li></ul><h4>Hazırlanış</h4><ol><li>Ak ve şekeri benmaride sürekli karıştır</li><li>termometreyle 71°C'ye ulaştır</li><li>ocaktan alıp soğuyana ve sert tepe oluşana dek çırp.</li></ol><h4>Hedef kıvam ve kritik nokta</h4><p>Pürüzsüz, yoğun; kap suya değmemeli.</p><h4>Kullanım alanları</h4><p>Pasta kaplama</p><h4>Alerjenler</h4><p>Yumurta</p></details><details class="saucefile"><summary>📄 İtalyan merengi</summary><h4>Malzemeler</h4><ul><li>100 g pastörize yumurta akı</li><li>200 g şeker</li><li>60 g su</li></ul><h4>Hazırlanış</h4><ol><li>Şeker ve suyu termometreyle 118°C'ye getir</li><li>köpürmüş aklara mikser çalışırken dikkatle ince akışla ekle</li><li>soğuyana dek çırp. Sıcak şurup nedeniyle yetişkin gözetimi gerekir.</li></ol><h4>Hedef kıvam ve kritik nokta</h4><p>Parlak, kararlı tepe; şurubu çırpıcıya dökme.</p><h4>Kullanım alanları</h4><p>Mousse, pasta kaplama</p><h4>Alerjenler</h4><p>Yumurta</p></details></details><p class="notice">Fondları süzdükten sonra küçük kaplarda hızla soğutun, 4°C veya altında saklayın; uzun saklama için dondurun. Reçeteler eğitim amaçlıdır.</p></section><section id="settings" class="recommend" hidden><h2>Ayarlar</h2><h3>Görünüm</h3><button id="theme" type="button" aria-label="Koyu temayı değiştir">🌙 Koyu mod</button><h3>Uygulama dili</h3><select id="language" aria-label="Uygulama dili"><option value="tr">Türkçe</option><option value="en">English</option></select><p id="langnote">Hazır tariflerin içerikleri Türkçe kalır.</p></section><section id="lab" class="recommend" hidden><h2>Chef Lab</h2><p>Kendi reçeteni ve duyusal değerlendirmelerini oluştur.</p><form id="labform"><input id="lname" required maxlength="100" placeholder="Tarif adı" aria-label="Tarif adı"><input id="lcat" required placeholder="Kategori" aria-label="Kategori"><label>Porsiyon <input id="lportion" type="number" min="1" max="1000" value="1" required></label><label>Malzemeler ve gramajlar<textarea id="ling" required placeholder="Her satıra bir malzeme ve gramaj"></textarea></label><label>Hazırlanış<textarea id="lsteps" required placeholder="Her satıra bir adım"></textarea></label><label>Alerjenler<input id="lall" placeholder="Örn. süt, yumurta"></label><h3>Flavor DNA</h3><p class="notice">Kendi duyusal değerlendirmen (0–10).</p><div id="sliders"></div><button type="submit">Tarifi kaydet</button><button type="button" id="labreset">Yeni tarif</button></form><p id="labstatus" role="status"></p></section><section id="vault" class="recommend" hidden><h2>Chef Vault</h2><p>Kişisel reçete arşivin ve Flavor DNA profillerin.</p><p id="vaultcount"></p><div id="labcards" class="cards"></div></section><section id="timer" class="recommend" hidden><h2>Mutfak kronometresi</h2><div id="clock" aria-label="Geçen süre">00:00:00</div><button id="startclock">Başlat</button> <button id="pauseclock">Duraklat</button> <button id="resetclock">Sıfırla</button></section><section id="pantry" class="recommend" hidden><h2>Elimde ne var?</h2><p>Mutfağındaki malzemeleri seç, sana uygun tarifi bulalım.</p><details id="stock-editor"><summary>Stok yönetimi</summary><form id="stockform"><input id="stockname" required placeholder="Malzeme"><label>Miktar (kg)<input id="stockqty" type="number" min="0" step="0.001" required></label><label>Fiyat (TL/kg)<input id="stockprice" type="number" min="0" step="0.01" required></label><label>Son kullanma<input id="stockdate" type="date"></label><button>Kaydet</button></form><div id="stockrows"></div></details><div class="pantry-controls"><label>Porsiyon <input id="pantry-portions" type="number" min="1" max="1000" step="1" value="2" inputmode="numeric"></label><label><input id="pantry-ready" type="checkbox"> Sadece yapılabilenler</label></div><div id="ingredients" class="ingredient-picker"></div><button id="recommend" type="button">Tarif öner</button><p id="pantry-status" role="status"></p><div id="recommendation"></div></section><section id="homeview">
-  <section class="cookbook-hero" aria-labelledby="hero-title">
-    <div class="hero-copy">
+  <section class="catalog-intro" aria-labelledby="hero-title">
+    <div class="intro-copy">
       <p id="quotetext" lang="en">Anyone can cook.</p>
-      <h1 id="hero-title">Bugün ne<br> pişiriyoruz?</h1>
-      <p>Tarifini seç, porsiyonunu ayarla ve mutfağa geç.</p>
-      <div class="hero-actions">
-        <button id="explore-recipes" type="button" class="primary-action">Tarifleri keşfet <span aria-hidden="true">↓</span></button>
-        <button type="button" data-quick="pantry">Elimde ne var?</button>
-      </div>
+      <h1 id="hero-title">Bugün ne pişiriyoruz?</h1>
+      <p>Tarifini bul, porsiyonunu ayarla ve mutfağa geç.</p>
     </div>
-    <div class="hero-illustration">
-      <img src="./assets/mutfakai-sofra.webp" alt="" width="1200" height="800" fetchpriority="high" decoding="async">
+    <div class="intro-actions">
+      <button id="explore-recipes" type="button" class="primary-action">Tarifleri keşfet</button>
+      <button type="button" data-quick="pantry">Elimde ne var?</button>
     </div>
   </section>
   <section class="catalog" aria-labelledby="recipes">
@@ -394,7 +475,7 @@ function recipeIllustration(id) {
   const number = Number(id.slice(1)) - 1;
   if (!/^t[0-9]{2}$/.test(id) || number < 0 || number >= 30) return null;
   return {
-    file: './assets/tarifler-' + (Math.floor(number / 6) + 1) + '.webp',
+    file: './assets/tarifler-v2-' + (Math.floor(number / 6) + 1) + '.webp',
     x: number % 3,
     y: Math.floor((number % 6) / 3),
   };
