@@ -11,6 +11,8 @@ Gastronomi öğrencileri ve küçük mutfaklar için tarif, stok ve maliyet yön
 - Chef AI: tarif, stok ve maliyet sorularına cihazda yerel yanıt. İsteğe bağlı Gemini bağlantısı çalışmazsa yerel yanıt gösterilir.
 - Tarif detayında Colab’dan depoya eklenen benzer tarif sonuçları.
 - Menü Planlayıcı: Birkaç tarifi farklı porsiyonlarla birleştirir; ortak gramajları, alışveriş eksiklerini, kayıtlı alerjenleri ve toplam malzeme maliyetini gösterir. Menü cihazda saklanır.
+- Hazırlık Modu: porsiyona göre ölçeklenen malzeme listesi, adım takibi ve cihazda saklanan ilerleme.
+- Menü Planlayıcı’nın alışveriş eksikleri TXT olarak indirilebilir.
 - Chef Lab: kişisel reçete oluşturma ve Flavor DNA öz değerlendirmesi.
 - Chef Vault: kişisel reçeteleri saklama, TXT ve JSON dışa aktarma.
 - Chef Archive: 25 temel sos, fond, hamur ve mereng reçetesi.
