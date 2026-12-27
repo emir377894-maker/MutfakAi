@@ -10,6 +10,7 @@ Gastronomi öğrencileri ve küçük mutfaklar için tarif, stok ve maliyet yön
 - Seçilen malzemelere ve porsiyon sayısına göre en fazla üç kural tabanlı tarif önerisi. Eksik seçim, yetersiz miktar ve geçmiş tarih ayrı gösterilir. Tam yapılabilen tarifler filtrelenebilir.
 - Chef AI: tarif, stok ve maliyet sorularına cihazda yerel yanıt. İsteğe bağlı Gemini bağlantısı çalışmazsa yerel yanıt gösterilir.
 - Tarif detayında Colab’dan depoya eklenen benzer tarif sonuçları.
+- Menü Planlayıcı: Birkaç tarifi farklı porsiyonlarla birleştirir; ortak gramajları, alışveriş eksiklerini, kayıtlı alerjenleri ve toplam malzeme maliyetini gösterir. Menü cihazda saklanır.
 - Chef Lab: kişisel reçete oluşturma ve Flavor DNA öz değerlendirmesi.
 - Chef Vault: kişisel reçeteleri saklama, TXT ve JSON dışa aktarma.
 - Chef Archive: 25 temel sos, fond, hamur ve mereng reçetesi.
