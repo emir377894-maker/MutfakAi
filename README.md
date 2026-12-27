@@ -6,8 +6,8 @@ Gastronomi öğrencileri ve küçük mutfaklar için tarif, stok ve maliyet yön
 
 ## Özellikler
 - 30 hazır tarif: gramaj, porsiyon, alerjen, hazırlama, teknik noktalar ve maliyet.
-- 39 örnek stok malzemesi; ekleme, düzenleme, silme ve cihazda saklama.
-- Seçilen malzemelere göre en fazla üç kural tabanlı tarif önerisi; eksik seçim, yetersiz miktar ve geçmiş tarih ayrı gösterilir.
+- 40 örnek stok malzemesi; ekleme, düzenleme, silme ve cihazda saklama.
+- Seçilen malzemelere ve porsiyon sayısına göre en fazla üç kural tabanlı tarif önerisi. Eksik seçim, yetersiz miktar ve geçmiş tarih ayrı gösterilir. Tam yapılabilen tarifler filtrelenebilir.
 - Chef AI: tarif, stok ve maliyet sorularına cihazda yerel yanıt. İsteğe bağlı Gemini bağlantısı çalışmazsa yerel yanıt gösterilir.
 - Tarif detayında Colab’dan depoya eklenen benzer tarif sonuçları.
 - Chef Lab: kişisel reçete oluşturma ve Flavor DNA öz değerlendirmesi.
