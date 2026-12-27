@@ -14,6 +14,8 @@ Gastronomi öğrencileri ve küçük mutfaklar için tarif, stok ve maliyet yön
 - Menü Planlayıcı: Birkaç tarifi farklı porsiyonlarla birleştirir; ortak gramajları, alışveriş eksiklerini, kayıtlı alerjenleri ve toplam malzeme maliyetini gösterir. Menü cihazda saklanır.
 - Hazırlık Modu: porsiyona göre ölçeklenen malzeme listesi, adım takibi ve cihazda saklanan ilerleme.
 - Menü Planlayıcı’nın alışveriş eksikleri TXT olarak indirilebilir.
+- Tarif Karşılaştır: iki tarifi eşit porsiyonda maliyet, stok, alışveriş eksikleri ve kayıtlı alerjenler açısından karşılaştırır.
+- Önce Kullan: tarihi yaklaşan stokları listeler ve yeterli miktarı bulunan malzemeleri kullanan tarifleri öne çıkarır.
 - Chef Lab: kişisel reçete oluşturma ve Flavor DNA öz değerlendirmesi.
 - Chef Vault: kişisel reçeteleri saklama, TXT ve JSON dışa aktarma.
 - Chef Archive: 25 temel sos, fond, hamur ve mereng reçetesi.
