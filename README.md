@@ -6,8 +6,10 @@ Gastronomi öğrencileri ve küçük mutfaklar için tarif, stok ve maliyet yön
 
 ## Özellikler
 - 30 hazır tarif: gramaj, porsiyon, alerjen, hazırlama, teknik noktalar ve maliyet.
-- 40 örnek stok malzemesi; ekleme, düzenleme, silme ve cihazda saklama.
-- Seçilen malzemelere, kayıtlı miktarlara ve son kullanma tarihlerine göre kural tabanlı öneri.
+- 39 örnek stok malzemesi; ekleme, düzenleme, silme ve cihazda saklama.
+- Seçilen malzemelere göre en fazla üç kural tabanlı tarif önerisi; eksik seçim, yetersiz miktar ve geçmiş tarih ayrı gösterilir.
+- Chef AI: tarif, stok ve maliyet sorularına cihazda yerel yanıt. İsteğe bağlı Gemini bağlantısı çalışmazsa yerel yanıt gösterilir.
+- Tarif detayında Colab’dan depoya eklenen benzer tarif sonuçları.
 - Chef Lab: kişisel reçete oluşturma ve Flavor DNA öz değerlendirmesi.
 - Chef Vault: kişisel reçeteleri saklama, TXT ve JSON dışa aktarma.
 - Chef Archive: 25 temel sos, fond, hamur ve mereng reçetesi.
@@ -22,7 +24,7 @@ Mutfakta mevcut malzemeleri değerlendirmek ve porsiyon maliyetini hesaplamak za
 3. Stokta bir malzemenin miktarını güncelle ve öneriyi tekrar çalıştır.
 
 ## Teknik yapı
-Statik HTML, CSS ve JavaScript; GitHub Pages. Kişisel reçeteler ve stok tarayıcının localStorage alanında tutulur. Sunucuya gönderilmez. Tarayıcı verilerinin temizlenmesi kayıtları silebilir.
+Statik HTML, CSS ve JavaScript; GitHub Pages. Kişisel reçeteler ve stok tarayıcının localStorage alanında tutulur. Yerel yanıt stok verisini göndermez. Kullanıcı Gemini seçeneğini seçip onaylarsa soru ve stok verisi yapılandırılmış AI hizmetine gönderilir. Tarayıcı verilerinin temizlenmesi kayıtları silebilir.
 
 ## AI ve değerlendirme
 - [Agent Skill taslağı](skills/mutfak-asistani/SKILL.md)
@@ -33,4 +35,4 @@ Statik HTML, CSS ve JavaScript; GitHub Pages. Kişisel reçeteler ve stok taray�
 - [Değişiklik geçmişi](CHANGELOG.md)
 
 ## Sınırlılıklar
-Gemini/Claude canlı entegrasyonu ve gerçek model ölçümleri henüz tamamlanmadı. EmbeddingGemma notebook çalıştırılmadı; model sürümü ve çıktı şeması ders kılavuzuna göre doğrulanmalı. Android APK ve ayrı tanıtım sitesi henüz yok. Bu sürüm orijinal Expo/EAS mimarisinden farklı bir web prototipidir. Tarayıcı ve cihaz testleri ile kullanıcı testleri tamamlanmalıdır. Tarifler, stok ve fiyatlar örnek veridir; gerçek alerjen güvenliği ve gıda tazeliği ayrıca doğrulanmalıdır. API anahtarları depoya eklenmez.
+Gemini için bir Worker adresi yapılandırıldı; gerçek servis yanıtı ve Gemini/Claude karşılaştırma sonuçları bu sürümde doğrulanmadı. Colab benzerlik çıktısı depoda; notebook’un model kimliği ve aynı çıktıyı yeniden ürettiği doğrulanmalı. Android APK ve ayrı tanıtım sitesi henüz yok. Bu sürüm orijinal Expo/EAS mimarisinden farklı bir web prototipidir. Tarayıcı ve cihaz testleri ile kullanıcı testleri tamamlanmalıdır. Tarifler, stok ve fiyatlar örnek veridir; gerçek alerjen güvenliği ve gıda tazeliği ayrıca doğrulanmalıdır. API anahtarları depoya eklenmez.
