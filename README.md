@@ -5,6 +5,7 @@ Gastronomi öğrencileri ve küçük mutfaklar için tarif, stok ve maliyet yön
 [Web uygulamasını aç](https://emir377894-maker.github.io/MutfakAi/)
 
 ## Özellikler
+- 30 tarife özel kuş bakışı yemek illüstrasyonu. Favoriler cihazda saklanır; rastgele tarif seçimi mevcut filtreye uyar.
 - 30 hazır tarif: gramaj, porsiyon, alerjen, hazırlama, teknik noktalar ve maliyet.
 - 40 örnek stok malzemesi; ekleme, düzenleme, silme ve cihazda saklama.
 - Seçilen malzemelere ve porsiyon sayısına göre en fazla üç kural tabanlı tarif önerisi. Eksik seçim, yetersiz miktar ve geçmiş tarih ayrı gösterilir. Tam yapılabilen tarifler filtrelenebilir.
