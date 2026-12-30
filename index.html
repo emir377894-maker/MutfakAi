@@ -431,6 +431,9 @@ button:hover:not(:disabled){box-shadow:0 2px 8px #0000000c}
 @media(max-width:600px){#cards{grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}#cards .recipe-copy{padding:12px}#cards .recipe-copy h3{font-size:21px}.recipe-meta{display:block}.recipe-meta .cost{display:block}.recipe-copy>button{max-width:100%;white-space:normal}.catalog-intro{padding:22px}.recipe-favorite{top:7px;right:7px}}
 @media(max-width:370px){#cards{grid-template-columns:1fr}}
 @media(prefers-reduced-motion:reduce){*,*::before,*::after{transition:none!important}}
+
+/* Mobile menu: one continuous scrollable list */
+@media(max-width:899px){#drawer{padding:8px 16px 20px;max-height:calc(100dvh - 75px);overflow-y:auto;overscroll-behavior:contain}#drawer .drawer-grid,#drawer .drawer-grid section{display:contents}#drawer .drawer-grid h2{display:none}#drawer button{display:block;width:100%;min-height:52px;text-align:left;border:0;border-bottom:1px solid var(--header-line);border-radius:0;padding:14px 12px;font-size:1rem}#drawer button[aria-current=page]{background:#ffffff12;color:#e1bd91}#drawer button:last-child{margin-bottom:0}}
 </style></head><body><header class="site-header">
   <div class="site-bar">
     <a class="site-brand" href="#home" aria-label="MutfakAI ana sayfa">Mutfak<span>AI</span></a>
