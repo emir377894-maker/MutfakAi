@@ -434,6 +434,8 @@ button:hover:not(:disabled){box-shadow:0 2px 8px #0000000c}
 
 /* Mobile menu: one continuous scrollable list */
 @media(max-width:899px){#drawer{padding:8px 16px 20px;max-height:calc(100dvh - 75px);overflow-y:auto;overscroll-behavior:contain}#drawer .drawer-grid,#drawer .drawer-grid section{display:contents}#drawer .drawer-grid h2{display:none}#drawer button{display:block;width:100%;min-height:52px;text-align:left;border:0;border-bottom:1px solid var(--header-line);border-radius:0;padding:14px 12px;font-size:1rem}#drawer button[aria-current=page]{background:#ffffff12;color:#e1bd91}#drawer button:last-child{margin-bottom:0}}
+
+#drawer .drawer-list{display:flex;flex-direction:column;gap:0;max-height:calc(100dvh - 120px);overflow-y:auto;overscroll-behavior:contain}#drawer .drawer-list button{flex:none;width:100%;text-align:left;min-height:48px;margin:0;padding:12px;border-radius:0;border-bottom:1px solid var(--line)}
 </style></head><body><header class="site-header">
   <div class="site-bar">
     <a class="site-brand" href="#home" aria-label="MutfakAI ana sayfa">Mutfak<span>AI</span></a>
@@ -448,11 +450,17 @@ button:hover:not(:disabled){box-shadow:0 2px 8px #0000000c}
     </div>
   </div>
   <div id="drawer-mobile"><nav id="drawer" hidden aria-label="Tüm araçlar">
-    <div class="drawer-grid">
-      <section><h2>Tarifler</h2><button data-view="home">Tarif koleksiyonu</button><button data-view="archive">Chef Archive</button><button data-view="compare">Tarif Karşılaştır</button></section>
-      <section><h2>Planlama</h2><button data-view="pantry">Elimde ne var?</button><button data-view="menu-plan">Menü Planlayıcı</button><button data-view="stock-priority">Önce Kullan</button><button data-view="timer">Mutfak Kronometresi</button></section>
-      <section><h2>Kendi tariflerin</h2><button data-view="lab">Chef Lab · Flavor DNA</button><button data-view="vault">Chef Vault</button><button data-view="ai">Chef AI</button><button data-view="settings">Ayarlar</button></section>
-    </div>
+    <div class="drawer-grid drawer-list"><button data-view="home">Tarif koleksiyonu</button>
+<button data-view="archive">Chef Archive</button>
+<button data-view="compare">Tarif Karşılaştır</button>
+<button data-view="pantry">Elimde ne var?</button>
+<button data-view="menu-plan">Menü Planlayıcı</button>
+<button data-view="stock-priority">Önce Kullan</button>
+<button data-view="timer">Mutfak Kronometresi</button>
+<button data-view="lab">Chef Lab · Flavor DNA</button>
+<button data-view="vault">Chef Vault</button>
+<button data-view="ai">Chef AI</button>
+<button data-view="settings">Ayarlar</button></div>
   </nav></div>
 </header><div class="workspace-layout"><div id="drawer-desktop" class="workspace-rail"></div><main>
 <section id="compare" class="recommend tool-page" hidden>
