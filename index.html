@@ -1,4 +1,4 @@
-<!doctype html><html lang="tr"><head><script>try{document.documentElement.dataset.theme=localStorage.getItem('mutfak-theme')||'light'}catch(e){}</script><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>MutfakAI</title><link rel="manifest" href="./manifest.webmanifest"><link rel="icon" href="./icon.svg"><meta name="theme-color" content="#222a22"><style>
+<!doctype html><html lang="tr"><head><script>try{document.documentElement.dataset.theme=localStorage.getItem('mutfak-theme')||'light'}catch(e){}</script><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>MutfakAI</title><link rel="manifest" href="./manifest.webmanifest"><link rel="icon" href="./icon.svg"><meta name="theme-color" content="#242424"><style>
 :root {
   color-scheme: light;
   --bg: #f5f1e9;
@@ -392,6 +392,45 @@ header > #drawer-mobile { width: 100%; padding: 0; display: block; }
   .catalog-intro { grid-template-columns: minmax(0,1fr) auto; }
   .intro-actions { flex-direction: column; }
 }
+
+/* Studio edition — neutral editorial palette, tablet-first */
+:root{--bg:#f3f2ef;--surface:#fffefa;--soft:#ebe8e2;--ink:#242424;--muted:#62615e;--line:#dedbd5;--accent:#80552d;--on-accent:#fff;--header:#242424;--header-text:#faf7f1;--header-line:#5c5852;--rail:#faf9f6;--rail-hover:#efede8;--rail-active:#e9e0d4;--shadow:0 8px 28px #29231b0a}
+html[data-theme=dark]{--bg:#171819;--surface:#222325;--soft:#2c2d30;--ink:#f4f2ef;--muted:#b9b8b6;--line:#3c3d40;--accent:#e1bd91;--on-accent:#24201c;--header:#202123;--header-text:#f4f2ef;--header-line:#48494c;--rail:#202123;--rail-hover:#2d2e31;--rail-active:#393530;--shadow:0 8px 28px #0002}
+body{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",system-ui,sans-serif;letter-spacing:-.012em}
+.site-header{box-shadow:0 1px 0 var(--header-line)}
+.site-brand span{color:#e1bd91}
+.site-bar button{border-radius:12px}
+.catalog-intro{position:relative;overflow:hidden;border-radius:24px;padding:clamp(24px,4vw,44px);background:var(--surface);border-top:3px solid var(--accent)}
+.catalog-intro .intro-copy h1{font-weight:500;letter-spacing:-.055em}
+.catalog-intro #quotetext{letter-spacing:.015em}
+.intro-actions button{border-radius:12px}
+.recipe-toolbar h2,.tool-page h2,.recommend h2{font-weight:500}
+.catalog-search input{min-height:52px;border-radius:14px;padding-inline:18px}
+.category-chips button{min-height:44px;padding-inline:15px}
+.category-chips button[aria-pressed=true]{background:var(--accent);border-color:var(--accent);color:var(--on-accent)}
+#cards{gap:18px}
+#cards .recipe-card{border-radius:20px;box-shadow:var(--shadow)}
+#cards .recipe-card > .food-art{aspect-ratio:1.25}
+#cards .recipe-copy{padding:18px}
+#cards .recipe-copy h3{font-weight:500}
+.recipe-meta small{font-size:.75rem;letter-spacing:.045em}
+.recipe-meta .cost{font-weight:700}
+.recipe-copy > button.primary-action{background:var(--accent);color:var(--on-accent);border-color:var(--accent);border-radius:10px}
+.recipe-copy > details{padding-top:14px}
+.recipe-favorite{box-shadow:0 3px 12px #0002}
+.workbench-grid button{border-radius:18px;padding:20px;box-shadow:var(--shadow)}
+.workbench-grid button strong{font-weight:500}
+.tool-page,.recommend:not(#chefquote){padding:clamp(20px,3vw,36px);border-radius:24px}
+button,input,select,textarea{border-radius:12px}
+button{transition:background .15s,border-color .15s,box-shadow .15s}
+button:hover:not(:disabled){box-shadow:0 2px 8px #0000000c}
+#drawer button[aria-current=page]{color:#e1bd91;border-color:#e1bd91}
+.drawer-grid h2{color:#e1bd91}
+@media(min-width:900px){.workspace-layout{grid-template-columns:200px minmax(0,1fr);gap:28px}.site-header .site-bar{grid-template-columns:200px minmax(0,1fr) auto}.workspace-rail{top:85px}#drawer-desktop #drawer{border-radius:20px;padding:18px 12px}#drawer-desktop #drawer button{font-size:.88rem;min-height:44px;padding:9px 11px;border-radius:10px}#drawer-desktop #drawer button[aria-current=page]{box-shadow:inset 3px 0 var(--accent)}#cards{grid-template-columns:repeat(3,minmax(0,1fr))}}
+@media(min-width:900px) and (max-width:1100px){#cards{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:600px){#cards{grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}#cards .recipe-copy{padding:12px}#cards .recipe-copy h3{font-size:21px}.recipe-meta{display:block}.recipe-meta .cost{display:block}.recipe-copy>button{max-width:100%;white-space:normal}.catalog-intro{padding:22px}.recipe-favorite{top:7px;right:7px}}
+@media(max-width:370px){#cards{grid-template-columns:1fr}}
+@media(prefers-reduced-motion:reduce){*,*::before,*::after{transition:none!important}}
 </style></head><body><header class="site-header">
   <div class="site-bar">
     <a class="site-brand" href="#home" aria-label="MutfakAI ana sayfa">Mutfak<span>AI</span></a>
