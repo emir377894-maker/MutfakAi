@@ -436,6 +436,44 @@ button:hover:not(:disabled){box-shadow:0 2px 8px #0000000c}
 @media(max-width:899px){#drawer{padding:8px 16px 20px;max-height:calc(100dvh - 75px);overflow-y:auto;overscroll-behavior:contain}#drawer .drawer-grid,#drawer .drawer-grid section{display:contents}#drawer .drawer-grid h2{display:none}#drawer button{display:block;width:100%;min-height:52px;text-align:left;border:0;border-bottom:1px solid var(--header-line);border-radius:0;padding:14px 12px;font-size:1rem}#drawer button[aria-current=page]{background:#ffffff12;color:#e1bd91}#drawer button:last-child{margin-bottom:0}}
 
 #drawer .drawer-list{display:flex;flex-direction:column;gap:0;max-height:calc(100dvh - 120px);overflow-y:auto;overscroll-behavior:contain}#drawer .drawer-list button{flex:none;width:100%;text-align:left;min-height:48px;margin:0;padding:12px;border-radius:0;border-bottom:1px solid var(--line)}
+
+.site-header .site-bar { grid-template-columns: minmax(0,1fr) auto minmax(0,1fr); }
+.site-header .desktop-nav { display: flex; }
+.site-header #menutoggle { display: flex; }
+.workspace-layout { display: block; }
+#drawer-mobile #drawer {
+  position: absolute;
+  inset: calc(100% + 8px) max(16px, calc((100% - 1440px)/2)) auto auto;
+  width: min(370px, calc(100% - 32px));
+  max-height: calc(100dvh - 90px);
+  overflow-y: auto;
+  overscroll-behavior: contain;
+  padding: 6px 9px;
+  background: var(--surface);
+  color: var(--ink);
+  border: 1px solid var(--line);
+  border-radius: 14px;
+  box-shadow: 0 14px 38px #0003;
+}
+#drawer-mobile #drawer .drawer-list { display: flex; flex-direction: column; gap: 0; max-height: none; overflow: visible; }
+#drawer-mobile #drawer .drawer-list button {
+  background: transparent;
+  color: var(--ink);
+  min-height: 48px;
+  padding: 9px 12px;
+  border: 0;
+  border-bottom: 1px solid var(--line);
+  border-radius: 0;
+  text-align: left;
+}
+#drawer-mobile #drawer .drawer-list button:hover,
+#drawer-mobile #drawer .drawer-list button[aria-current=page] { background: var(--soft); color: var(--ink); }
+#drawer-mobile #drawer .drawer-list button:last-child { border-bottom: 0; }
+#drawer-mobile #drawer :focus-visible { outline-color: var(--accent); outline-offset: -3px; }
+@media (max-width: 760px) {
+  .site-header .site-bar { grid-template-columns: 1fr auto; }
+  .site-header .desktop-nav { display: none; }
+}
 </style></head><body><header class="site-header">
   <div class="site-bar">
     <a class="site-brand" href="#home" aria-label="MutfakAI ana sayfa">Mutfak<span>AI</span></a>
@@ -444,7 +482,7 @@ button:hover:not(:disabled){box-shadow:0 2px 8px #0000000c}
       <button type="button" data-route="pantry">Stok</button>
       <button type="button" data-route="menu-plan">Menü planı</button>
     </nav>
-    <span id="section-label" class="section-label" aria-hidden="true"></span><div class="site-controls">
+    <div class="site-controls">
       <button id="quick-theme" type="button" aria-label="Koyu görünümü aç" aria-pressed="false">☾</button>
       <button id="menutoggle" type="button" aria-label="Tüm araçları aç" aria-expanded="false" aria-controls="drawer"><span aria-hidden="true">☰</span><span class="menu-label">Menü</span></button>
     </div>
@@ -462,7 +500,7 @@ button:hover:not(:disabled){box-shadow:0 2px 8px #0000000c}
 <button data-view="ai">Chef AI</button>
 <button data-view="settings">Ayarlar</button></div>
   </nav></div>
-</header><div class="workspace-layout"><div id="drawer-desktop" class="workspace-rail"></div><main>
+</header><div class="workspace-layout"><main>
 <section id="compare" class="recommend tool-page" hidden>
   <h2>Tarif Karşılaştır</h2>
   <p>İki tarifi aynı porsiyon sayısında maliyet ve stok açısından karşılaştır.</p>
@@ -1164,24 +1202,26 @@ render();
 
 const tastes=['Tatlı','Tuzlu','Ekşi','Umami','Bitter','Acı'];let lab=[],editing=null;try{const saved=JSON.parse(localStorage.getItem('mutfak-lab-v1')||'[]');if(Array.isArray(saved))lab=saved}catch(e){}function persistLab(){try{localStorage.setItem('mutfak-lab-v1',JSON.stringify(lab));el('labstatus').textContent='Tarif kaydedildi.'}catch(e){el('labstatus').textContent='Tarayıcı depolaması kullanılamıyor; değişiklikler geçici.'}}for(const [i,t] of tastes.entries()){const label=node('label','',el('sliders'));node('span',t,label);const range=node('input','',label);range.type='range';range.min=0;range.max=10;range.value=0;range.id='taste'+i;const out=node('span','0',label);out.id='tasteval'+i;range.addEventListener('input',()=>out.textContent=range.value)}function flavorBars(values,parent){for(const [i,t] of tastes.entries()){const row=node('div','',parent,'flavorrow');node('span',t,row);const track=node('div','',row,'flavortrack');const fill=node('div','',track,'flavorfill');const v=Math.max(0,Math.min(10,Number(values[i])||0));fill.style.width=v*10+'%';node('span',v+'/10',row)}}function resetLab(){editing=null;el('labform').reset();for(let i=0;i<6;i++){el('taste'+i).value=0;el('tasteval'+i).textContent='0'}}function renderLab(){const root=el('labcards');root.replaceChildren();el('vaultcount').textContent=lab.length+' kişisel reçete';if(!lab.length)node('p','Arşivin henüz boş. Chef Lab üzerinden ilk reçeteni oluştur.',root,'notice');for(const r of lab){const a=node('article','',root);node('h3',r.name,a);node('small',r.cat+' · '+r.portion+' porsiyon',a);node('h4','Flavor DNA',a);flavorBars(r.flavor,a);const det=node('details','',a);node('summary','Reçeteyi incele',det);node('h4','Malzemeler',det);for(const line of r.ing.split('\n'))node('p',line,det);node('h4','Hazırlanış',det);for(const line of r.steps.split('\n'))node('p',line,det);node('p','Alerjen: '+(r.all||'Belirtilmedi'),det);for(const format of ['txt','json']){const download=node('button','Dosyaya kaydet · '+format.toUpperCase(),a);download.onclick=()=>exportRecipe(r,format)}const edit=node('button','Düzenle',a);edit.onclick=()=>{editing=r.id;for(const [key,id] of Object.entries({name:'lname',cat:'lcat',portion:'lportion',ing:'ling',steps:'lsteps',all:'lall'}))el(id).value=r[key];r.flavor.forEach((v,i)=>{el('taste'+i).value=v;el('tasteval'+i).textContent=v});location.hash='lab';showView('lab');el('labform').scrollIntoView()};const del=node('button','Sil',a);del.onclick=()=>{if(confirm('Bu kişisel tarif silinsin mi?')){lab=lab.filter(x=>x.id!==r.id);if(editing===r.id)resetLab();persistLab();renderLab()}}}}el('labform').addEventListener('submit',e=>{e.preventDefault();const item={id:editing||Date.now().toString(),name:el('lname').value.trim(),cat:el('lcat').value.trim(),portion:Number(el('lportion').value),ing:el('ling').value.trim(),steps:el('lsteps').value.trim(),all:el('lall').value.trim(),flavor:tastes.map((_,i)=>Number(el('taste'+i).value))};if(!item.name||!item.cat||!item.ing||!item.steps)return;lab=lab.filter(x=>x.id!==item.id);lab.push(item);persistLab();resetLab();renderLab();location.hash='vault';showView('vault')});el('labreset').onclick=resetLab;renderLab();let elapsed=0,started=null;function tick(){const sec=Math.floor((elapsed+(started===null?0:Date.now()-started))/1000);el('clock').textContent=[Math.floor(sec/3600),Math.floor(sec/60)%60,sec%60].map(x=>String(x).padStart(2,'0')).join(':')}el('startclock').onclick=()=>{if(started===null)started=Date.now();tick()};el('pauseclock').onclick=()=>{if(started!==null){elapsed+=Date.now()-started;started=null}tick()};el('resetclock').onclick=()=>{elapsed=0;started=null;tick()};setInterval(tick,250);const drawer = el('drawer');
 const menu = el('menutoggle');
-const wideNavigation = matchMedia('(min-width: 900px)');
+function setMenuOpen(open, restoreFocus = false) {
+  drawer.hidden = !open;
+  menu.setAttribute('aria-expanded', String(open));
+  const label = open ? 'Tüm araçları kapat' : 'Tüm araçları aç';
+  menu.setAttribute('data-original-aria-label', label);
+  menu.setAttribute('aria-label', label);
+  if (restoreFocus) menu.focus();
+}
 
 function closeMenu() {
-  drawer.hidden = !wideNavigation.matches;
-  menu.setAttribute('aria-expanded', 'false');
+  setMenuOpen(false);
 }
 
-function placeNavigation() {
-  el(wideNavigation.matches ? 'drawer-desktop' : 'drawer-mobile').append(drawer);
-  closeMenu();
-}
-
-placeNavigation();
-wideNavigation.addEventListener('change', placeNavigation);
 menu.addEventListener('click', () => {
-  if (wideNavigation.matches) return;
-  drawer.hidden = !drawer.hidden;
-  menu.setAttribute('aria-expanded', String(!drawer.hidden));
+  const open = drawer.hidden;
+  setMenuOpen(open);
+  if (open) (drawer.querySelector('[aria-current=page]') || drawer.querySelector('button'))?.focus();
+});
+document.addEventListener('click', event => {
+  if (!drawer.hidden && !drawer.contains(event.target) && !menu.contains(event.target)) closeMenu();
 });
 
 const views = {
@@ -1197,10 +1237,9 @@ function showView(requested) {
   if (view === 'compare') renderComparison();
   if (view === 'stock-priority') renderStockPriority();
 
-  for (const button of drawer.querySelectorAll('[data-view]')) {
-    if (button.dataset.view === view) {
+  for (const button of document.querySelectorAll('#drawer [data-view], .desktop-nav [data-route]')) {
+    if ((button.dataset.view || button.dataset.route) === view) {
       button.setAttribute('aria-current', 'page');
-      el('section-label').textContent = view === 'home' ? '' : button.textContent.trim();
     } else {
       button.removeAttribute('aria-current');
     }
@@ -1215,15 +1254,15 @@ function navigateTo(view) {
 }
 
 drawer.querySelectorAll('[data-view]').forEach(button =>
-  button.addEventListener('click', () => navigateTo(button.dataset.view)));
+  button.addEventListener('click', () => {
+    setMenuOpen(false, true);
+    navigateTo(button.dataset.view);
+  }));
 document.querySelectorAll('[data-quick], [data-route]').forEach(button =>
   button.addEventListener('click', () => navigateTo(button.dataset.quick || button.dataset.route)));
 window.addEventListener('hashchange', () => showView(location.hash.slice(1)));
 document.addEventListener('keydown', event => {
-  if (event.key === 'Escape' && !wideNavigation.matches && !drawer.hidden) {
-    closeMenu();
-    menu.focus();
-  }
+  if (event.key === 'Escape' && !drawer.hidden) setMenuOpen(false, true);
 });
 document.querySelector('.site-brand').addEventListener('click', () => {
   if (location.hash === '#home') showView('home');
